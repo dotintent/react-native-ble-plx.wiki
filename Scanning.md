@@ -21,7 +21,7 @@ bleManager.stopDeviceScan()
 
 ### Notes
 * iOS:
-  * Background scanning—one _must_ provide a non-empty `UUIDs` array and be aware of [how the app behaviour will change](https://developer.apple.com/library/content/documentation/NetworkingInternetWeb/Conceptual/CoreBluetooth_concepts/CoreBluetoothBackgroundProcessingForIOSApps/PerformingTasksWhileYourAppIsInTheBackground.html)
+  * Background scanning—one [_must_ provide a non-empty `UUIDs`](https://developer.apple.com/documentation/corebluetooth/cbcentralmanager/1518986-scanforperipheralswithservices) array and be aware of [how the app behaviour will change](https://developer.apple.com/library/content/documentation/NetworkingInternetWeb/Conceptual/CoreBluetooth_concepts/CoreBluetoothBackgroundProcessingForIOSApps/PerformingTasksWhileYourAppIsInTheBackground.html).
 * Android:
   * Background scanning—the OS may kill the application on arbitrary moment once in the background. There are native ways of [waking/keeping the app](https://developer.android.com/guide/background/index.html)
   * Performing other BLE actions while scan is active [may cause problems on some devices](https://stackoverflow.com/a/47841993/6564880).
