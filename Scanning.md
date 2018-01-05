@@ -10,7 +10,8 @@ bleManager.startDeviceScan(
 ```
 
 * `UUIDs`—Array of strings containing `UUID`s of `Service`s which are registered in scanned `Device`. If `null` is passed, all available `Device`s will be scanned.
-* `ScanOptions`—Optional configuration for scanning operation. Currently it supports only `allowDuplicates` option for iOS.
+* `ScanOptions`—Optional configuration for scanning operation. 
+  * `allowDuplicates?: boolean`—duplicate scanning records are received more frequently [iOS only—default `false`]. On Android the duplicates will be emitted.
 * `listener`—Function which will be called for every scanned `Device` (devices may be scanned multiple times). It's first argument is potential `Error` which is set to non `null` value when scanning failed. You have to start scanning process again if that happens. Second argument is a scanned `Device`
 
 When the scan is no longer needed one must call:
