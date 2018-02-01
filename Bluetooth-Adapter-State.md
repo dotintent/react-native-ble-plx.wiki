@@ -1,10 +1,10 @@
 Interacting with BLE devices needs specific conditions under which it will possible. To find out what is the current state of the Bluetooth Adapter two functions are available:
-```
+```js
 bleManager.state(): Promise<$Keys<typeof State>>
 ```
 The above function returns a Promise which will resolve with current, global `State` of a `BleManager`. All APIs are working only when active state is `PoweredOn`.
 
-```
+```js
 onStateChange(
   listener: (newState: $Keys<typeof State>) => void,
   emitCurrentState: boolean = false,
@@ -13,7 +13,7 @@ onStateChange(
 The `listener` registered will be notified about `State` changes of a `BleManager`. When observing is no longer needed one must call `subscription.remove()` to unsubscribe.
 
 ### Possible states:
-```
+```js
 /**
  * Device Bluetooth Low Energy state. It's keys are used to check {@link #blemanagerstate} values
  * received by {@link BleManager}
