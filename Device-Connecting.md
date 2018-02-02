@@ -14,6 +14,8 @@ bleManager.connectToDevice(
   * `autoConnect?: boolean`—Whether to directly connect to the remote device (false) or to automatically connect as soon as the remote device becomes available (true). [Android only]
   * `requestMTU?: number`—Whether MTU size will be negotiated to this value. It is not guaranteed to get it after connection is successful.
 
+The promise resolves when the device get's connected
+
 When the connection is no longer needed one should disconnect by either calling:
 ```
 device.cancelConnection(): Promise<Device>
