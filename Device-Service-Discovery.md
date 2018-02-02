@@ -20,5 +20,5 @@ When the service discovery was already performed after the connection has been e
 or
 
     bleManager.servicesForDevice(deviceIdentifier: DeviceId): Promise<Array<Service>>
-`deviceIdentifier: DeviceId`—is obtained from `device.id`
+* `deviceIdentifier: DeviceId`—is obtained from `device.id`
 The promise will resolve with services that were discovered for a particular device
