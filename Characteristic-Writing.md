@@ -30,7 +30,7 @@ or
 * `characteristicUUID: UUID`—the `UUID` of characteristic to write
 * `transactionId: TransactionId`—optional `TransactionId` which can be used in `bleManager.cancelTransaction()` function
 
-The resulting Promise emits this {@link Characteristic} when the response is received. Latest value may not be stored inside returned object.
+The resulting Promise emits this characteristic when the response is received. Latest value may not be stored inside returned object.
 
 # Without Response
 Unlike the above write type this one does not induce a `Write Response` from the peripheral (therefore it is sometimes referred as a `Write Command`). Not all peripherals/characteristics support this type of write. It is generally faster to send more data to the peripheral but in expense of loosing the ability to know if the peripheral is able to process the bulk of data (it is peripheral's responsibility to control the flow).
