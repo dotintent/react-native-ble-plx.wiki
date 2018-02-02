@@ -1,4 +1,4 @@
-To connect to a device one needs to first [scan it](https://github.com/Polidea/react-native-ble-plx/wiki/Scanning).
+To connect to a device one needs to first [scan it]https://github.com/Polidea/react-native-ble-plx/wiki/Bluetooth-Scanning).
 
 When a `Device` is scanned it is possible to establish a connection by calling:
 ```
