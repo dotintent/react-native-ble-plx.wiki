@@ -7,7 +7,7 @@ bleManager.connectToDevice(
   options: ?ConnectionOptions,
 ): Promise<Device>
 ```
-* `deviceIdentifier: DeviceId`—is obtained from `Device.id`
+* `deviceIdentifier: DeviceId`—is obtained from `device.id`
   * Android—it is the MAC address
   * iOS—it is an UUID
 * `options: ?ConnectionOptions`—Connection specific options to be passed before connection happen.
