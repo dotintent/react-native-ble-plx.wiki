@@ -32,7 +32,7 @@ or
 
 * `deviceIdentifier: DeviceId`—is obtained from `device.id`
 * `serviceUUID: UUID`—the `UUID` of service that contains the characteristic to setup notification/indication
-* `characteristicUUID: UUID`—the `UUID` of the characteristic to setup notification/indication
+* `characteristicUUID: UUID`—the `UUID` of characteristic to setup notification/indication
 * `listener: (error: ?Error, characteristic: ?Characteristic) => void`—the listener for characteristic value changes. Will receive either `error` or `characteristic` with updated value but not both. 
 * `transactionId: TransactionId`—optional `TransactionId` which can be used in `bleManager.cancelTransaction()` function.
 
