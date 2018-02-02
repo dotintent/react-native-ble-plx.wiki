@@ -1,6 +1,6 @@
 There are two currently supported ways to write a characteristic:
-* [with response](https://github.com/Polidea/react-native-ble-plx/wiki/Characteristic-Writing#With-Response)
-* [without response](https://github.com/Polidea/react-native-ble-plx/wiki/Characteristic-Writing#Without-Response)
+* [with response](https://github.com/Polidea/react-native-ble-plx/wiki/Characteristic-Writing#with-response)
+* [without response](https://github.com/Polidea/react-native-ble-plx/wiki/Characteristic-Writing#without-response)
 # With Response
 This is the default way of writing characteristics (sometimes referred as a `Write Request`). It consists of a `Write Request` and a following `Write Response` indicating wether the write has been accepted by the peripheral.
 
