@@ -28,6 +28,7 @@ or
 * `deviceIdentifier: DeviceId`—is obtained from `device.id`
 * `serviceUUID: UUID`—the `UUID` of service that contains the characteristic to write
 * `characteristicUUID: UUID`—the `UUID` of characteristic to write
+* `base64Value: Base64`—Value in Base64 format.
 * `transactionId: TransactionId`—optional `TransactionId` which can be used in `bleManager.cancelTransaction()` function
 
 The resulting Promise emits this characteristic when the response is received. Latest value may not be stored inside returned object.
@@ -59,6 +60,7 @@ or
 * `deviceIdentifier: DeviceId`—is obtained from `device.id`
 * `serviceUUID: UUID`—the `UUID` of service that contains the characteristic to write
 * `characteristicUUID: UUID`—the `UUID` of characteristic to write
+* `base64Value: Base64`—Value in Base64 format.
 * `transactionId: TransactionId`—optional `TransactionId` which can be used in `bleManager.cancelTransaction()` function
 
 The resulting Promise emits this {@link Characteristic} when the request is queued. Latest value may not be stored inside returned object.
