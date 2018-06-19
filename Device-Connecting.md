@@ -1,4 +1,4 @@
-To connect to a device one needs to first [scan it]https://github.com/Polidea/react-native-ble-plx/wiki/Bluetooth-Scanning).
+To connect to a device one needs to first [scan it](https://github.com/Polidea/react-native-ble-plx/wiki/Bluetooth-Scanning).
 
 When a `Device` is scanned it is possible to establish a connection by calling:
 ```
@@ -25,6 +25,8 @@ or
 bleManager.cancelDeviceConnection(deviceIdentifier: DeviceId): Promise<Device>
 ```
 In both situations the returned `Promise` will be resolved with the same (closed) `Device`
+
+It is possible to have a few connections established at the same time.
 
 Note:
 * on some Android devices [connecting when a scan is running may cause problems](https://stackoverflow.com/a/47841993/6564880)
