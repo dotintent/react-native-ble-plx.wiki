@@ -40,3 +40,4 @@ Note:
 * Android:
   * Theoretically if the notification/indication is 20 bytes long the client is responsible to issue a characteristic read afterwards to read any data that could not fit into the limit. Android does not perform the read by default
   * On vanilla Android BLE API it is possible to choose wether notification or indication is setup if a characteristic supports both but the iOS does not allow to choose—that is why it is not possible to do so in this library
+* There is no need to write Client Characteristic Configuration descriptor at all. It is handled by the library/OS.
