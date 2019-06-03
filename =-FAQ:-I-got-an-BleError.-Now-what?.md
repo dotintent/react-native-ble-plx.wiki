@@ -18,7 +18,9 @@ This section contains frequent mistakes made by newbies to the BLE and may be ex
 ## (Android) Scan cannot start but I have location permissions
 Check if the `Location Services` (GPS/location switch under the top bar) is also turned on.
 
-## `ERROR: Service X for device ? not found`
+## Service/Characteristic not found
+`BleError: Service X for device ? not found`
+
 Most probably the service you try to use is not available. Possible causes:
 1. `Device.discoverAllServicesAndCharacteristics()` was not yet finished. This procedure should be used _every_ time the `Device` is connected
 2. A mistake in the `Service` UUID was made. You can perform `Device.discoverAllServicesAndCharacteristics()` and list all the discovered `Characteristic`s from every `Service` and check what UUIDs are present.
@@ -27,6 +29,6 @@ Most probably the service you try to use is not available. Possible causes:
 Check if the [`Characteristic`](https://github.com/Polidea/react-native-ble-plx/blob/master/src/Characteristic.js) you try to interact with has the property to work this way. Not every characteristic is readable/writable/notfiable. To check the properties of all characteristics you can perform `Device.discoverAllServicesAndCharacteristics()` and go through all `Service.characteristics()`.
 
 ## (iOS) Notifications emit error but it works using different tools
-`BleError: Characteristic X notify change failed for device Y and service Z`
+`BleError: Characteristic X notify change failed for device ? and service Z`
 
 Most probably the device you are using is not conforming to the `Core Bluetooth Specification` and the `Characteristic` you try to monitor does not have a Client Characteristic Configuration descriptor.
