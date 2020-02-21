@@ -1,5 +1,3 @@
-# BLE in background mode on iOS
-
 This document describes how background mode is implemented on iOS concerning the BLE functionality and how the React Native application should cooperate. I'll start by listing the most important external resources, which I highly recommend to go through during this read:
 
 1) [React Native iOS project used to test all of the functionalities presented here.](https://github.com/PolideaPlayground/BleInTheBackground-iOS)
