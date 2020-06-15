@@ -92,10 +92,10 @@ Checkout example source code to see how BackgroundTask API is used in practice.
 
 As the above diagram shows, there is a possibility that the application may get killed after a certain amount of time. It's worth to be able to simulate that behavior to test if `restoredStateFunction` is properly implemented.
 
-To do that you can use XCode debugger:
+To do that you can use Xcode debugger:
 
 1) Connect your phone and put the application to the background.
-2) From the XCode menu select: Debug / Attach to Process / YourProcessName.
+2) From the Xcode menu select: Debug / Attach to Process / YourProcessName.
 3) Stop debugger by clicking a button or from the menu: Debug / Pause.
 4) In LLDB console type: `p (int)raise(9);` which kills the process.
 5) Resume debugger by clicking a button or from the menu: Debug / Continue.
@@ -111,7 +111,7 @@ In normal circumstances, BackgroundTask can give you around 15 minutes of proces
 
 To enable background processing:
 
-* Click on your project in the XCode, go to `Settings & Capabilities` and enable `Background processing` in the `Background Modes` group.
+* Click on your project in the Xcode, go to `Settings & Capabilities` and enable `Background processing` in the `Background Modes` group.
 * Open `Info.plist` file and add your task identifier to the array under the `BGTaskSchedulerPermittedIdentifiers` key.
 * Register your task before application finishes launch.
 * Look into implementation in the example.
@@ -120,12 +120,12 @@ To enable background processing:
 
 After specified amount of time, which should be higher than 15 minutes after application went to the background mode, app should wake up and start the processing task.
 
-To start background task from XCode debugger type:
+To start background task from Xcode debugger type:
 ```
 e -l objc -- (void)[[BGTaskScheduler sharedScheduler] _simulateLaunchForTaskWithIdentifier:@"TASK_IDENTIFIER"]
 ```
 
-To abort background task from XCode debugger type:
+To abort background task from Xcode debugger type:
 ```
 e -l objc -- (void)[[BGTaskScheduler sharedScheduler] _simulateExpirationForTaskWithIdentifier:@"TASK_IDENTIFIER"]
 ```
