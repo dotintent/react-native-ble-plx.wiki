@@ -22,3 +22,5 @@ or
 * `characteristicUUID: UUID`—the `UUID` of characteristic to read
 
 The promise is resolved when the value of the characteristic is successfully read
+
+or
