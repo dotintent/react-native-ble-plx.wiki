@@ -24,3 +24,8 @@ or
 The promise is resolved when the value of the characteristic is successfully read
 
 or
+
+    service.readCharacteristic(
+      characteristicUUID: UUID,
+      transactionId: ?TransactionId
+    ): Promise<Characteristic>
